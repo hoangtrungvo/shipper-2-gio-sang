@@ -1,0 +1,26 @@
+config_version=5
+
+[application]
+
+config/name="Shipper 2 Gio Sang"
+run/main_scene="res://menu.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+
+[internationalization]
+
+locale/fallback="vi"
+
+[autoload]
+
+CotTruyen="*res://them/cot_truyen.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+anti_aliasing/quality/msaa_3d=1
